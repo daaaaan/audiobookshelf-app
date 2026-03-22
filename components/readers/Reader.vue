@@ -414,9 +414,10 @@ export default {
         } else if (this.ereaderSettings.tapToNavigate) {
           const ratio = this.touchstartX / screen.width
           if (ratio <= 0.25) {
-            this.prev()
+            // Delay to let epubjs snap.js finish processing the same touch event
+            setTimeout(() => this.prev(), 80)
           } else if (ratio >= 0.75) {
-            this.next()
+            setTimeout(() => this.next(), 80)
           } else {
             this.toggleToolbar()
           }
@@ -457,18 +458,20 @@ export default {
         return
       }
 
-      this.touchstartX = e.touches[0].screenX
-      this.touchstartY = e.touches[0].screenY
+      const touch = e.touches ? e.touches[0] : e
+      this.touchstartX = touch.screenX
+      this.touchstartY = touch.screenY
       this.touchstartTime = Date.now()
-      this.touchIdentifier = e.touches[0].identifier
+      this.touchIdentifier = touch.identifier
     },
     touchend(e) {
-      if (this.touchIdentifier !== e.changedTouches[0].identifier) {
+      const touch = e.changedTouches ? e.changedTouches[0] : e
+      if (e.changedTouches && this.touchIdentifier !== touch.identifier) {
         return
       }
 
-      this.touchendX = e.changedTouches[0].screenX
-      this.touchendY = e.changedTouches[0].screenY
+      this.touchendX = touch.screenX
+      this.touchendY = touch.screenY
       this.handleGesture()
     },
     closeEvt() {
