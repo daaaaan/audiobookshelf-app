@@ -118,6 +118,12 @@
               </div>
               <ui-toggle-btns v-model="ereaderSettings.keepScreenAwake" name="keep-awake" :items="onOffToggleButtonItems" @input="settingsUpdated" />
             </div>
+            <div class="flex items-center mb-6">
+              <div class="w-32">
+                <p class="text-sm">{{ $strings.LabelNavigateWithTap }}</p>
+              </div>
+              <ui-toggle-btns v-model="ereaderSettings.tapToNavigate" name="tap-navigate" :items="onOffToggleButtonItems" @input="settingsUpdated" />
+            </div>
           </div>
         </div>
       </div>
@@ -154,7 +160,8 @@ export default {
         textStroke: 0,
         navigateWithVolume: 'enabled',
         navigateWithVolumeWhilePlaying: false,
-        keepScreenAwake: false
+        keepScreenAwake: false,
+        tapToNavigate: true
       }
     }
   },
@@ -404,6 +411,15 @@ export default {
       if (touchDistance < 30) {
         if (this.showSettingsModal) {
           this.showSettingsModal = false
+        } else if (this.ereaderSettings.tapToNavigate) {
+          const ratio = this.touchstartX / screen.width
+          if (ratio <= 0.25) {
+            this.prev()
+          } else if (ratio >= 0.75) {
+            this.next()
+          } else {
+            this.toggleToolbar()
+          }
         } else {
           this.toggleToolbar()
         }

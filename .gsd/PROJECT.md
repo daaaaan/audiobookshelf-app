@@ -10,7 +10,7 @@ Tap left/right edges of the screen to go back/forward a page while reading — t
 
 ## Current State
 
-Fresh project. Upstream audiobookshelf-app cloned to /tmp/abs-app for reference. The modification targets `components/readers/Reader.vue` (parent touch handler) and the individual reader components.
+M001 complete and verified — all 8 requirements validated. Tap zones navigate pages in all reader types (S01), settings toggle enables/disables with localStorage persistence (S02). Two files modified: `components/readers/Reader.vue` and `strings/en-us.json`.
 
 ## Architecture / Key Patterns
 
@@ -26,4 +26,4 @@ See `.gsd/REQUIREMENTS.md` for the explicit capability contract, requirement sta
 
 ## Milestone Sequence
 
-- [ ] M001: Tap Zone Navigation — Add tap-to-navigate zones and settings toggle to the ereader
+- [x] M001: Tap Zone Navigation — Add tap-to-navigate zones and settings toggle to the ereader

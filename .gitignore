@@ -96,3 +96,25 @@ sw.*
 .gsd/activity/
 .gsd/worktrees/
 .gsd/browser-state/
+
+# ── GSD baseline (auto-generated) ──
+Thumbs.db
+*.swo
+*~
+.idea/
+.vscode/
+*.code-workspace
+.env.*
+!.env.example
+.next/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+venv/
+target/
+vendor/
+coverage/
+.cache/
+tmp/

@@ -21,7 +21,7 @@
 
 ## Tasks
 
-- [ ] **T01: Add zone-aware tap navigation to Reader.vue handleGesture** `est:20m`
+- [x] **T01: Add zone-aware tap navigation to Reader.vue handleGesture** `est:20m`
   - Why: This is the entire slice — add tap zone detection to the existing short-tap branch and the `tapToNavigate` setting property
   - Files: `/tmp/abs-app/components/readers/Reader.vue`
   - Do: (1) Add `tapToNavigate: true` to the `ereaderSettings` data object at ~line 148. (2) In `handleGesture()` at ~line 404, replace the `else { this.toggleToolbar() }` block inside `if (touchDistance < 30)` with zone detection: when `tapToNavigate` is enabled, compute `ratio = this.touchstartX / screen.width`, then left ≤0.25 → `this.prev()`, right ≥0.75 → `this.next()`, center → `this.toggleToolbar()`. When `tapToNavigate` is disabled, fall through to existing `this.toggleToolbar()`. Use `screen.width` as denominator since existing code uses `screenX`. Keep the `showSettingsModal` close behavior unchanged.

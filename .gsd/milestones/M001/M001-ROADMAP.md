@@ -47,10 +47,10 @@ This milestone is complete only when all are true:
 
 ## Slices
 
-- [ ] **S01: Tap zone page navigation** `risk:medium` `depends:[]`
+- [x] **S01: Tap zone page navigation** `risk:medium` `depends:[]`
   > After this: tapping left/right edges of the screen navigates pages in all reader types, center tap toggles toolbar. Verifiable in dev server browser.
 
-- [ ] **S02: Tap navigation settings toggle** `risk:low` `depends:[S01]`
+- [x] **S02: Tap navigation settings toggle** `risk:low` `depends:[S01]`
   > After this: user can enable/disable tap navigation from ereader settings modal, preference persists across sessions.
 
 ## Boundary Map

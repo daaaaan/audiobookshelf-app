@@ -204,6 +204,7 @@
   "LabelNavigateWithVolumeWhilePlaying": "Allow volume keys to navigate while playing",
   "LabelNavigateWithVolumeWhilePlayingDisabled": "Off",
   "LabelNavigateWithVolumeWhilePlayingEnabled": "On",
+  "LabelNavigateWithTap": "Navigate with tap zones",
   "LabelNever": "Never",
   "LabelNewestAuthors": "Newest Authors",
   "LabelNewestEpisodes": "Newest Episodes",
