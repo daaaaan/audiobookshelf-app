@@ -10,43 +10,5 @@
 {"ts":"2026-03-22T17:22:58.101Z","flowId":"134ae6a1-737f-4f7a-912c-3d4aa4af1535","seq":5,"eventType":"iteration-end","data":{"iteration":2}}
 {"ts":"2026-03-22T17:22:58.102Z","flowId":"4194f5ce-48be-4e2a-945e-d9460a53382d","seq":1,"eventType":"iteration-start","data":{"iteration":3}}
 {"ts":"2026-03-22T17:22:58.155Z","flowId":"4194f5ce-48be-4e2a-945e-d9460a53382d","seq":2,"eventType":"dispatch-match","rule":"executing → execute-task","data":{"unitType":"execute-task","unitId":"M001/S01/T01"}}
-{"ts":"2026-03-22T17:45:07.271Z","flowId":"242f3fb9-529b-488a-99bd-eb3c4d98aca7","seq":1,"eventType":"iteration-start","data":{"iteration":1}}
-{"ts":"2026-03-22T17:45:07.482Z","flowId":"242f3fb9-529b-488a-99bd-eb3c4d98aca7","seq":2,"eventType":"dispatch-match","rule":"executing → execute-task","data":{"unitType":"execute-task","unitId":"M001/S01/T01"}}
-{"ts":"2026-03-22T17:45:07.530Z","flowId":"242f3fb9-529b-488a-99bd-eb3c4d98aca7","seq":3,"eventType":"unit-start","data":{"unitType":"execute-task","unitId":"M001/S01/T01"}}
-{"ts":"2026-03-22T17:46:10.790Z","flowId":"242f3fb9-529b-488a-99bd-eb3c4d98aca7","seq":4,"eventType":"unit-end","data":{"unitType":"execute-task","unitId":"M001/S01/T01","status":"completed","artifactVerified":true},"causedBy":{"flowId":"242f3fb9-529b-488a-99bd-eb3c4d98aca7","seq":3}}
-{"ts":"2026-03-22T17:46:12.585Z","flowId":"5392fbdf-bc25-41bc-8770-f5adee6473e8","seq":1,"eventType":"iteration-start","data":{"iteration":2}}
-{"ts":"2026-03-22T17:46:12.770Z","flowId":"5392fbdf-bc25-41bc-8770-f5adee6473e8","seq":2,"eventType":"dispatch-match","rule":"summarizing → complete-slice","data":{"unitType":"complete-slice","unitId":"M001/S01"}}
-{"ts":"2026-03-22T17:46:12.820Z","flowId":"5392fbdf-bc25-41bc-8770-f5adee6473e8","seq":3,"eventType":"unit-start","data":{"unitType":"complete-slice","unitId":"M001/S01"}}
-{"ts":"2026-03-22T17:47:36.645Z","flowId":"5392fbdf-bc25-41bc-8770-f5adee6473e8","seq":4,"eventType":"unit-end","data":{"unitType":"complete-slice","unitId":"M001/S01","status":"completed","artifactVerified":true},"causedBy":{"flowId":"5392fbdf-bc25-41bc-8770-f5adee6473e8","seq":3}}
-{"ts":"2026-03-22T17:47:37.860Z","flowId":"5392fbdf-bc25-41bc-8770-f5adee6473e8","seq":5,"eventType":"iteration-end","data":{"iteration":2}}
-{"ts":"2026-03-22T17:47:37.860Z","flowId":"83797d07-5a5e-4be2-af2c-0ae889261eef","seq":1,"eventType":"iteration-start","data":{"iteration":3}}
-{"ts":"2026-03-22T17:47:38.045Z","flowId":"83797d07-5a5e-4be2-af2c-0ae889261eef","seq":2,"eventType":"dispatch-match","rule":"planning (no research, not S01) → research-slice","data":{"unitType":"research-slice","unitId":"M001/S02"}}
-{"ts":"2026-03-22T17:47:38.095Z","flowId":"83797d07-5a5e-4be2-af2c-0ae889261eef","seq":3,"eventType":"unit-start","data":{"unitType":"research-slice","unitId":"M001/S02"}}
-{"ts":"2026-03-22T17:48:38.276Z","flowId":"83797d07-5a5e-4be2-af2c-0ae889261eef","seq":4,"eventType":"unit-end","data":{"unitType":"research-slice","unitId":"M001/S02","status":"completed","artifactVerified":true},"causedBy":{"flowId":"83797d07-5a5e-4be2-af2c-0ae889261eef","seq":3}}
-{"ts":"2026-03-22T17:48:39.537Z","flowId":"83797d07-5a5e-4be2-af2c-0ae889261eef","seq":5,"eventType":"iteration-end","data":{"iteration":3}}
-{"ts":"2026-03-22T17:48:39.537Z","flowId":"b8c17351-e1e5-4af9-963f-ff253b20272e","seq":1,"eventType":"iteration-start","data":{"iteration":4}}
-{"ts":"2026-03-22T17:48:39.713Z","flowId":"b8c17351-e1e5-4af9-963f-ff253b20272e","seq":2,"eventType":"dispatch-match","rule":"planning → plan-slice","data":{"unitType":"plan-slice","unitId":"M001/S02"}}
-{"ts":"2026-03-22T17:48:39.764Z","flowId":"b8c17351-e1e5-4af9-963f-ff253b20272e","seq":3,"eventType":"unit-start","data":{"unitType":"plan-slice","unitId":"M001/S02"}}
-{"ts":"2026-03-22T17:49:32.360Z","flowId":"b8c17351-e1e5-4af9-963f-ff253b20272e","seq":4,"eventType":"unit-end","data":{"unitType":"plan-slice","unitId":"M001/S02","status":"completed","artifactVerified":true},"causedBy":{"flowId":"b8c17351-e1e5-4af9-963f-ff253b20272e","seq":3}}
-{"ts":"2026-03-22T17:49:33.575Z","flowId":"b8c17351-e1e5-4af9-963f-ff253b20272e","seq":5,"eventType":"iteration-end","data":{"iteration":4}}
-{"ts":"2026-03-22T17:49:33.575Z","flowId":"a383139b-6d0c-4035-a763-e2f4c6ef60fb","seq":1,"eventType":"iteration-start","data":{"iteration":5}}
-{"ts":"2026-03-22T17:49:33.755Z","flowId":"a383139b-6d0c-4035-a763-e2f4c6ef60fb","seq":2,"eventType":"dispatch-match","rule":"executing → execute-task","data":{"unitType":"execute-task","unitId":"M001/S02/T01"}}
-{"ts":"2026-03-22T17:49:33.807Z","flowId":"a383139b-6d0c-4035-a763-e2f4c6ef60fb","seq":3,"eventType":"unit-start","data":{"unitType":"execute-task","unitId":"M001/S02/T01"}}
-{"ts":"2026-03-22T17:50:33.438Z","flowId":"a383139b-6d0c-4035-a763-e2f4c6ef60fb","seq":4,"eventType":"unit-end","data":{"unitType":"execute-task","unitId":"M001/S02/T01","status":"completed","artifactVerified":true},"causedBy":{"flowId":"a383139b-6d0c-4035-a763-e2f4c6ef60fb","seq":3}}
-{"ts":"2026-03-22T17:50:34.785Z","flowId":"a383139b-6d0c-4035-a763-e2f4c6ef60fb","seq":5,"eventType":"iteration-end","data":{"iteration":5}}
-{"ts":"2026-03-22T17:50:34.786Z","flowId":"6d086d60-927c-4466-a67d-6fd5b1b4d35b","seq":1,"eventType":"iteration-start","data":{"iteration":6}}
-{"ts":"2026-03-22T17:50:35.006Z","flowId":"6d086d60-927c-4466-a67d-6fd5b1b4d35b","seq":2,"eventType":"dispatch-match","rule":"summarizing → complete-slice","data":{"unitType":"complete-slice","unitId":"M001/S02"}}
-{"ts":"2026-03-22T17:50:35.037Z","flowId":"6d086d60-927c-4466-a67d-6fd5b1b4d35b","seq":3,"eventType":"unit-start","data":{"unitType":"complete-slice","unitId":"M001/S02"}}
-{"ts":"2026-03-22T17:51:27.637Z","flowId":"6d086d60-927c-4466-a67d-6fd5b1b4d35b","seq":4,"eventType":"unit-end","data":{"unitType":"complete-slice","unitId":"M001/S02","status":"completed","artifactVerified":true},"causedBy":{"flowId":"6d086d60-927c-4466-a67d-6fd5b1b4d35b","seq":3}}
-{"ts":"2026-03-22T17:51:28.879Z","flowId":"6d086d60-927c-4466-a67d-6fd5b1b4d35b","seq":5,"eventType":"iteration-end","data":{"iteration":6}}
-{"ts":"2026-03-22T17:51:28.880Z","flowId":"cbe5ce81-ac97-42cb-bb58-31fa3434aba8","seq":1,"eventType":"iteration-start","data":{"iteration":7}}
-{"ts":"2026-03-22T17:51:29.058Z","flowId":"cbe5ce81-ac97-42cb-bb58-31fa3434aba8","seq":2,"eventType":"dispatch-match","rule":"validating-milestone → validate-milestone","data":{"unitType":"validate-milestone","unitId":"M001"}}
-{"ts":"2026-03-22T17:51:29.107Z","flowId":"cbe5ce81-ac97-42cb-bb58-31fa3434aba8","seq":3,"eventType":"unit-start","data":{"unitType":"validate-milestone","unitId":"M001"}}
-{"ts":"2026-03-22T17:51:56.395Z","flowId":"cbe5ce81-ac97-42cb-bb58-31fa3434aba8","seq":4,"eventType":"unit-end","data":{"unitType":"validate-milestone","unitId":"M001","status":"completed","artifactVerified":true},"causedBy":{"flowId":"cbe5ce81-ac97-42cb-bb58-31fa3434aba8","seq":3}}
-{"ts":"2026-03-22T17:51:57.511Z","flowId":"cbe5ce81-ac97-42cb-bb58-31fa3434aba8","seq":5,"eventType":"iteration-end","data":{"iteration":7}}
-{"ts":"2026-03-22T17:51:57.511Z","flowId":"21e9cc4f-90e0-4b00-a43c-5e0a5359b585","seq":1,"eventType":"iteration-start","data":{"iteration":8}}
-{"ts":"2026-03-22T17:51:57.844Z","flowId":"21e9cc4f-90e0-4b00-a43c-5e0a5359b585","seq":2,"eventType":"dispatch-match","rule":"completing-milestone → complete-milestone","data":{"unitType":"complete-milestone","unitId":"M001"}}
-{"ts":"2026-03-22T17:51:57.873Z","flowId":"21e9cc4f-90e0-4b00-a43c-5e0a5359b585","seq":3,"eventType":"unit-start","data":{"unitType":"complete-milestone","unitId":"M001"}}
-{"ts":"2026-03-22T17:53:29.758Z","flowId":"21e9cc4f-90e0-4b00-a43c-5e0a5359b585","seq":4,"eventType":"unit-end","data":{"unitType":"complete-milestone","unitId":"M001","status":"completed","artifactVerified":true},"causedBy":{"flowId":"21e9cc4f-90e0-4b00-a43c-5e0a5359b585","seq":3}}
-{"ts":"2026-03-22T17:53:31.216Z","flowId":"21e9cc4f-90e0-4b00-a43c-5e0a5359b585","seq":5,"eventType":"iteration-end","data":{"iteration":8}}
-{"ts":"2026-03-22T17:53:31.216Z","flowId":"73751667-e620-4af4-a5e0-5c7e94cd7e41","seq":1,"eventType":"iteration-start","data":{"iteration":9}}
+{"ts":"2026-03-22T17:27:14.789Z","flowId":"97709120-13c4-4388-9b00-ad7b05c7ea17","seq":2,"eventType":"terminal","data":{"reason":"no-active-milestone"}}
+{"ts":"2026-03-22T17:53:31.828Z","flowId":"73751667-e620-4af4-a5e0-5c7e94cd7e41","seq":2,"eventType":"terminal","data":{"reason":"milestone-complete","milestoneId":"M001"}}
