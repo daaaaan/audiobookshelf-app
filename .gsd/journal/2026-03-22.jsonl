@@ -1,0 +1,12 @@
+{"ts":"2026-03-22T17:20:17.330Z","flowId":"fbf13f82-a602-4481-a234-b8fca2a8001d","seq":1,"eventType":"iteration-start","data":{"iteration":1}}
+{"ts":"2026-03-22T17:20:17.422Z","flowId":"fbf13f82-a602-4481-a234-b8fca2a8001d","seq":2,"eventType":"dispatch-match","rule":"planning (no research, not S01) → research-slice","data":{"unitType":"research-slice","unitId":"M001/S01"}}
+{"ts":"2026-03-22T17:20:17.485Z","flowId":"fbf13f82-a602-4481-a234-b8fca2a8001d","seq":3,"eventType":"unit-start","data":{"unitType":"research-slice","unitId":"M001/S01"}}
+{"ts":"2026-03-22T17:21:31.460Z","flowId":"fbf13f82-a602-4481-a234-b8fca2a8001d","seq":4,"eventType":"unit-end","data":{"unitType":"research-slice","unitId":"M001/S01","status":"completed","artifactVerified":true},"causedBy":{"flowId":"fbf13f82-a602-4481-a234-b8fca2a8001d","seq":3}}
+{"ts":"2026-03-22T17:21:32.783Z","flowId":"fbf13f82-a602-4481-a234-b8fca2a8001d","seq":5,"eventType":"iteration-end","data":{"iteration":1}}
+{"ts":"2026-03-22T17:21:32.783Z","flowId":"134ae6a1-737f-4f7a-912c-3d4aa4af1535","seq":1,"eventType":"iteration-start","data":{"iteration":2}}
+{"ts":"2026-03-22T17:21:32.834Z","flowId":"134ae6a1-737f-4f7a-912c-3d4aa4af1535","seq":2,"eventType":"dispatch-match","rule":"planning → plan-slice","data":{"unitType":"plan-slice","unitId":"M001/S01"}}
+{"ts":"2026-03-22T17:21:32.864Z","flowId":"134ae6a1-737f-4f7a-912c-3d4aa4af1535","seq":3,"eventType":"unit-start","data":{"unitType":"plan-slice","unitId":"M001/S01"}}
+{"ts":"2026-03-22T17:22:57.329Z","flowId":"134ae6a1-737f-4f7a-912c-3d4aa4af1535","seq":4,"eventType":"unit-end","data":{"unitType":"plan-slice","unitId":"M001/S01","status":"completed","artifactVerified":true},"causedBy":{"flowId":"134ae6a1-737f-4f7a-912c-3d4aa4af1535","seq":3}}
+{"ts":"2026-03-22T17:22:58.101Z","flowId":"134ae6a1-737f-4f7a-912c-3d4aa4af1535","seq":5,"eventType":"iteration-end","data":{"iteration":2}}
+{"ts":"2026-03-22T17:22:58.102Z","flowId":"4194f5ce-48be-4e2a-945e-d9460a53382d","seq":1,"eventType":"iteration-start","data":{"iteration":3}}
+{"ts":"2026-03-22T17:22:58.155Z","flowId":"4194f5ce-48be-4e2a-945e-d9460a53382d","seq":2,"eventType":"dispatch-match","rule":"executing → execute-task","data":{"unitType":"execute-task","unitId":"M001/S01/T01"}}
